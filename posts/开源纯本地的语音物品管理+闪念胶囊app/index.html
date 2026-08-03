@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="zh" dir="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>开源、纯本地的语音物品管理&#43;闪念胶囊App | 青云的Blog</title>
+<meta name="keywords" content="app, vibe coding">
+<meta name="description" content="离线版的闪念胶囊&#43;物品管理">
+<meta name="author" content="青云">
+<link rel="canonical" href="https://fantasyao.github.io/posts/%E5%BC%80%E6%BA%90%E7%BA%AF%E6%9C%AC%E5%9C%B0%E7%9A%84%E8%AF%AD%E9%9F%B3%E7%89%A9%E5%93%81%E7%AE%A1%E7%90%86&#43;%E9%97%AA%E5%BF%B5%E8%83%B6%E5%9B%8Aapp/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.03b13baa56626d1aecdeaff647e4f3c59cb57beeb64f8e5b704b758cde908790.css" integrity="" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://fantasyao.github.io/img/favicon512.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://fantasyao.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://fantasyao.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://fantasyao.github.io/apple-touch-icon.png">
+<link rel="mask-icon" href="https://fantasyao.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-track {
+                background: 0 0;
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-thumb {
+                border-color: var(--theme);
+            }
+        }
+
+    </style>
+</noscript><head>
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-web/style.css" />
+
+ <style>
+body {
+      font-family: "LXGW WenKai Screen";
+      font-weight: normal;
+    }
+	code {
+     font-family: "LXGW WenKai Screen", sans-serif;
+ }
+ </style>
+</head>
+<meta property="og:title" content="开源、纯本地的语音物品管理&#43;闪念胶囊App" />
+<meta property="og:description" content="离线版的闪念胶囊&#43;物品管理" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://fantasyao.github.io/posts/%E5%BC%80%E6%BA%90%E7%BA%AF%E6%9C%AC%E5%9C%B0%E7%9A%84%E8%AF%AD%E9%9F%B3%E7%89%A9%E5%93%81%E7%AE%A1%E7%90%86&#43;%E9%97%AA%E5%BF%B5%E8%83%B6%E5%9B%8Aapp/" /><meta property="og:image" content="https://fantasyao.github.io/images/papermod-cover.png"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-07-29T01:33:29+08:00" />
+<meta property="article:modified_time" content="2026-07-29T01:33:29+08:00" />
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://fantasyao.github.io/images/papermod-cover.png"/>
+
+<meta name="twitter:title" content="开源、纯本地的语音物品管理&#43;闪念胶囊App"/>
+<meta name="twitter:description" content="离线版的闪念胶囊&#43;物品管理"/>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "https://fantasyao.github.io/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "开源、纯本地的语音物品管理+闪念胶囊App",
+      "item": "https://fantasyao.github.io/posts/%E5%BC%80%E6%BA%90%E7%BA%AF%E6%9C%AC%E5%9C%B0%E7%9A%84%E8%AF%AD%E9%9F%B3%E7%89%A9%E5%93%81%E7%AE%A1%E7%90%86+%E9%97%AA%E5%BF%B5%E8%83%B6%E5%9B%8Aapp/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "开源、纯本地的语音物品管理+闪念胶囊App",
+  "name": "开源、纯本地的语音物品管理\u002b闪念胶囊App",
+  "description": "离线版的闪念胶囊+物品管理",
+  "keywords": [
+    "app", "vibe coding"
+  ],
+  "articleBody": "app叫声物记，使用flutter开发，目前仅有安卓端\n功能概述 主要功能：\n物品管理：通过语音存物品，语音查询物品，\n搬家情况下解放双手的存物品、查物品。\n语音笔记，闪念胶囊，一键快速录音并转写记录。\napp使用离线语音模型，所有功能均在本地处理，全程不用联网，不上传用户任何数据。\napp页面-简单介绍： 适用场景： 平时总找不到东西放哪里的； 想物品管理，但是懒得打字的，觉得打字效率太慢了； 搬家收纳时，把物品放入了某个箱子，但是去新家时不知道放在哪个箱子里； 搬家时在箱子上写了标签备注，但是只写箱子里的大致分类和主要事物，由于在搬家时箱子里一般会放入一些填充空间的杂物，比如放锅碗瓢盆的箱子里，担心互相碰坏，可能会放个有弹性的洗发露进去填充空间。但是最后封箱的时候忘记了标注洗发露，结果新家复原的时候找不到洗发露，我就遇到过好几次这种(苦恼 想临时记个笔记，但是嫌app启动步骤太多的(解锁手机、找到app，点击新建按钮，开始打字) 基于上述原因，开发了声物记app。\n功能1: 语音存物品 理念：不用打字，直接长按录音说：洗发露在3号箱子里、牙刷在厨房小推车；就会拆分成：洗发露-3号箱子；牙刷-厨房小推车，一键存为物品记录。 功能2: 语音存物品-热词替换 我的普通话不太标准，因此增加了热词替换功能\n比如：冰箱，我的发音会被识别成冰响，和我有同样困扰的，可以去设置替换词：冰响 = 冰箱，就可以自动替换了(此处功能为借鉴)\n功能3: 语音查询物品-双重查询 很着急找东西的时候，我是真的懒得打字，所以查询物品也支持语音查询。并且支持物品和位置双重查询。\n比如：电风扇在哪里-\u003e电风扇在桌子上。\n或者：客厅里有什么-\u003e客厅里有收音机。 功能4: 搬家模式-解放双手 在搬家模式下：就不用长按录音输入了，直接把手机放在一旁，app会根据声音活跃度智能检测并开始录音识别。一边把物品放入箱子里，一边对着手机说话就行。搬家时也不用一直看着屏幕，app有语音反馈，识别失败会有提示音，成功时会有语音朗读：【已把牙刷放入绿色箱子】，解放双手，解放眼睛，专注搬家(误\n搬家模式的演示视频：（声音较大，注意调整音量）\nhttps://www.bilibili.com/video/BV11yM96nE23/\n功能5: 随手记-闪念胶囊 由于很喜欢闪念胶囊的功能设计，不用锤子后，市面上又没有类似的并且我觉得满意的app，就想着自己做一个类似的放进去。\n核心功能是支持长按音量键，就能快速启动app并且开始录音，然后再次长按就能转写文字。 对于不方便说话的场景：双击音量键，就能快速启动app并新建文本笔记，键盘都自动拉起了，一步到位，减轻磨损。\n举例场景：走在路上突然想记录，从口袋里拿出手机，按下电源键点亮屏幕，直接长按音量键，app启动录音时会震动反馈，此时就可开始说话，说完再长按音量键，2次震动反馈后转写文字，全程不用看屏幕找按钮。\n如果使用手机系统自带的方式来绑定快捷方式，比如三星的日常程序、甚至不用亮屏，不用解锁，直接就能启动，就真的和闪念胶囊在启动效率上没有区别了。\n特别的说明：随手记的快速录音和快速文本笔记，手机只要亮屏就能启动，未解锁情况下也能正常录音并转写(得意，叉腰)。\n(补充说明：快速录音功能需要开启无障碍权限，港版三星只需开启无障碍就行，小米手机需要额外开启：后台弹出页面、锁屏显示、后台-无限制、自启动等权限，不然无障碍会被关)\n（补充2：由于app未上架，所以无障碍开启时大概率会遇到提示：受限制；由受限设置控制）解决方法：不同手机路径有区别，三星是进入应用详情-点击右上角-开启-授权；小米是应用信息-权限管理-右上角-允许应用获取权限-授权，后续再去无障碍里开启就行）\n具体开启步骤可以参考下方图片里的内容(图片引用自gkd 的官方文档介绍)\n图片原链接: https://gkd.li/guide/faq\n本app开源，没有联网功能，完全离线可用，可以放心开启无障碍。不开也不影响其他功能，只会影响快速录音笔记。\n随手记还支持以下功能：\n功能5.1：快速跳转和ai对话 点击笔记卡片的【对话按钮】，就能把文字复制，并打开对应的AI应用，快速开始对话(Chatgpt、DeepSeek、Kimi) 防吐槽： 有人可能会觉得这个功能没啥用，因为gpt里本身就支持语音转文字，但是我就是不想把我的声音信息传出去。\n又有人会问了，现在的输入法都有离线语音功能，完全可以关闭这些输入法的联网权限，使用离线语音识别来使用，回应：那些输入法我信不过，因为输入法就算关掉联网权限，也可以通过跨应用数据共享信息来上传服务器。\n而我用的小企鹅输入法，虽然开源安全，但是语音识别实在是不好用。\n综上，开发了这个功能。\n功能5.2: 日历待办 在笔记中检测到时间，对应时间就会变为可点击的蓝色，点击后就能创建提醒。相当于一个闹钟待办。比如：周三下午6点提醒我去看电影-【周三下午6点】就会变成蓝色，点击后就能创建对应时间【去看电影】的提醒。 功能5.3: 随手记-也支持语音查询物品 可在随手记页面，直接说：牙刷在哪里，也能触发物品查询。 功能6: 支持md-和obsidian搭配 笔记支持导出为md格式，可以设定导出文件夹绑定为obsidian的文件夹，就能在手机上快速录入笔记到obsidian中了，这样就解决obsidian的移动端没有语音识别的痛点了，众所周知，obsidian的安卓版实在是启动太慢了，移动端编辑体验也实在是不好。 数据-用户掌握 关于数据方面，笔记和物品列表都支持导入导出，格式是csv表格。\n项目仓库地址： https://github.com/fantasyao/shengwuji\napp下载地址： https://github.com/fantasyao/shengwuji/releases\n下载apk，安装即可。\n后续开发计划 美化页面-科技以换皮为本\n优化搬家模式下的声音检测和识别效果\n优化搬家模式的语音反馈，现阶段语音还是有点机械\n增加主题编辑器，让用户自己设计改造喜欢的页面\n致谢：\n本app使用flutter开发，用的语音框架是sherpa_onnx，语音模型是SenseVoice模型。\n灵感来源：\n热词替换功能，来自于CapsWriter\n音量键长按录音的功能，来自于idea note\n侧滑删除动效，来自于小宇宙的订阅列表\n闪念胶囊来自于锤子\n",
+  "wordCount" : "86",
+  "inLanguage": "zh",
+  "datePublished": "2026-07-29T01:33:29+08:00",
+  "dateModified": "2026-07-29T01:33:29+08:00",
+  "author":{
+    "@type": "Person",
+    "name": "青云"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fantasyao.github.io/posts/%E5%BC%80%E6%BA%90%E7%BA%AF%E6%9C%AC%E5%9C%B0%E7%9A%84%E8%AF%AD%E9%9F%B3%E7%89%A9%E5%93%81%E7%AE%A1%E7%90%86+%E9%97%AA%E5%BF%B5%E8%83%B6%E5%9B%8Aapp/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "青云的Blog",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://fantasyao.github.io/img/favicon512.png"
+    }
+  }
+}
+</script>
+</head>
+
+<body class="" id="top">
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.body.classList.add('dark');
+    } else if (localStorage.getItem("pref-theme") === "light") {
+        document.body.classList.remove('dark')
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.body.classList.add('dark');
+    }
+
+</script>
+
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://fantasyao.github.io/" accesskey="h" title="青云的Blog (Alt + H)">
+                        
+                    <img src="https://fantasyao.github.io/images/%E8%95%BE%E9%9B%8511-modified_hucf1d0b7682db85ea92cd68c84649c042_554823_0x45_resize_box_3.png" alt="" aria-label="logo"
+                        height="45">青云的Blog</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://fantasyao.github.io/archives" title="时间轴">
+                    <span>时间轴</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://fantasyao.github.io/tags/" title="Tags">
+                    <span>Tags</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://fantasyao.github.io/search/" title="搜索">
+                    <span>搜索</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://fantasyao.github.io/links/" title="友链">
+                    <span>友链</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/adityatelange/hugo-PaperMod/wiki/" title="主题WiKi">
+                    <span>主题WiKi</span>&nbsp;
+                    <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="12" width="12">
+                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14L21 3"></path>
+                    </svg>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="https://fantasyao.github.io/">主页</a>&nbsp;»&nbsp;<a href="https://fantasyao.github.io/posts/">Posts</a></div>
+    <h1 class="post-title entry-hint-parent">
+      开源、纯本地的语音物品管理&#43;闪念胶囊App
+    </h1>
+    <div class="post-meta"><span title='2026-07-29 01:33:29 +0800 CST'>2026-07-29</span>&nbsp;·&nbsp;1 分钟&nbsp;·&nbsp;青云
+
+</div>
+  </header> <aside id="toc-container" class="toc-container wide">
+    <div class="toc">
+        <details  open>
+            <summary accesskey="c" title="(Alt + C)">
+                <span class="details">目录</span>
+            </summary>
+
+            <div class="inner"><ul>
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd%e6%a6%82%e8%bf%b0" aria-label="功能概述">功能概述</a></li>
+                    <li>
+                        <a href="#%e9%80%82%e7%94%a8%e5%9c%ba%e6%99%af" aria-label="适用场景：">适用场景：</a></li>
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd1-%e8%af%ad%e9%9f%b3%e5%ad%98%e7%89%a9%e5%93%81" aria-label="功能1: 语音存物品">功能1: 语音存物品</a></li>
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd2-%e8%af%ad%e9%9f%b3%e5%ad%98%e7%89%a9%e5%93%81-%e7%83%ad%e8%af%8d%e6%9b%bf%e6%8d%a2" aria-label="功能2: 语音存物品-热词替换">功能2: 语音存物品-热词替换</a></li>
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd3-%e8%af%ad%e9%9f%b3%e6%9f%a5%e8%af%a2%e7%89%a9%e5%93%81-%e5%8f%8c%e9%87%8d%e6%9f%a5%e8%af%a2" aria-label="功能3: 语音查询物品-双重查询">功能3: 语音查询物品-双重查询</a></li>
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd4-%e6%90%ac%e5%ae%b6%e6%a8%a1%e5%bc%8f-%e8%a7%a3%e6%94%be%e5%8f%8c%e6%89%8b" aria-label="功能4: 搬家模式-解放双手">功能4: 搬家模式-解放双手</a></li>
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd5-%e9%9a%8f%e6%89%8b%e8%ae%b0-%e9%97%aa%e5%bf%b5%e8%83%b6%e5%9b%8a" aria-label="功能5: 随手记-闪念胶囊">功能5: 随手记-闪念胶囊</a><ul>
+                            
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd51%e5%bf%ab%e9%80%9f%e8%b7%b3%e8%bd%ac%e5%92%8cai%e5%af%b9%e8%af%9d" aria-label="功能5.1：快速跳转和ai对话">功能5.1：快速跳转和ai对话</a></li>
+                    <li>
+                        <a href="#%e9%98%b2%e5%90%90%e6%a7%bd" aria-label="防吐槽：">防吐槽：</a></li>
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd52-%e6%97%a5%e5%8e%86%e5%be%85%e5%8a%9e" aria-label="功能5.2: 日历待办">功能5.2: 日历待办</a></li>
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd53-%e9%9a%8f%e6%89%8b%e8%ae%b0-%e4%b9%9f%e6%94%af%e6%8c%81%e8%af%ad%e9%9f%b3%e6%9f%a5%e8%af%a2%e7%89%a9%e5%93%81" aria-label="功能5.3: 随手记-也支持语音查询物品">功能5.3: 随手记-也支持语音查询物品</a></li></ul>
+                    </li>
+                    <li>
+                        <a href="#%e5%8a%9f%e8%83%bd6-%e6%94%af%e6%8c%81md-%e5%92%8cobsidian%e6%90%ad%e9%85%8d" aria-label="功能6: 支持md-和obsidian搭配">功能6: 支持md-和obsidian搭配</a></li>
+                    <li>
+                        <a href="#%e6%95%b0%e6%8d%ae-%e7%94%a8%e6%88%b7%e6%8e%8c%e6%8f%a1" aria-label="数据-用户掌握">数据-用户掌握</a></li>
+                    <li>
+                        <a href="#%e9%a1%b9%e7%9b%ae%e4%bb%93%e5%ba%93%e5%9c%b0%e5%9d%80" aria-label="项目仓库地址：">项目仓库地址：</a></li>
+                    <li>
+                        <a href="#app%e4%b8%8b%e8%bd%bd%e5%9c%b0%e5%9d%80" aria-label="app下载地址：">app下载地址：</a></li>
+                    <li>
+                        <a href="#%e5%90%8e%e7%bb%ad%e5%bc%80%e5%8f%91%e8%ae%a1%e5%88%92" aria-label="后续开发计划">后续开发计划</a>
+                    </li>
+                </ul>
+            </div>
+        </details>
+    </div>
+</aside>
+<script>
+    let activeElement;
+    let elements;
+    window.addEventListener('DOMContentLoaded', function (event) {
+        checkTocPosition();
+
+        elements = document.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]');
+         
+         activeElement = elements[0];
+         const id = encodeURI(activeElement.getAttribute('id')).toLowerCase();
+         document.querySelector(`.inner ul li a[href="#${id}"]`).classList.add('active');
+     }, false);
+
+    window.addEventListener('resize', function(event) {
+        checkTocPosition();
+    }, false);
+
+    window.addEventListener('scroll', () => {
+        
+        activeElement = Array.from(elements).find((element) => {
+            if ((getOffsetTop(element) - window.pageYOffset) > 0 && 
+                (getOffsetTop(element) - window.pageYOffset) < window.innerHeight/2) {
+                return element;
+            }
+        }) || activeElement
+
+        elements.forEach(element => {
+             const id = encodeURI(element.getAttribute('id')).toLowerCase();
+             if (element === activeElement){
+                 document.querySelector(`.inner ul li a[href="#${id}"]`).classList.add('active');
+             } else {
+                 document.querySelector(`.inner ul li a[href="#${id}"]`).classList.remove('active');
+             }
+         })
+     }, false);
+
+    const main = parseInt(getComputedStyle(document.body).getPropertyValue('--article-width'), 10);
+    const toc = parseInt(getComputedStyle(document.body).getPropertyValue('--toc-width'), 10);
+    const gap = parseInt(getComputedStyle(document.body).getPropertyValue('--gap'), 10);
+
+    function checkTocPosition() {
+        const width = document.body.scrollWidth;
+
+        if (width - main - (toc * 2) - (gap * 4) > 0) {
+            document.getElementById("toc-container").classList.add("wide");
+        } else {
+            document.getElementById("toc-container").classList.remove("wide");
+        }
+    }
+
+    function getOffsetTop(element) {
+        if (!element.getClientRects().length) {
+            return 0;
+        }
+        let rect = element.getBoundingClientRect();
+        let win = element.ownerDocument.defaultView;
+        return rect.top + win.pageYOffset;   
+    }
+</script>
+
+
+  <div class="post-content"><p>app叫声物记，使用flutter开发，目前仅有安卓端</p>
+<h2 id="功能概述">功能概述<a hidden class="anchor" aria-hidden="true" href="#功能概述">#</a></h2>
+<p>主要功能：</p>
+<ul>
+<li>
+<p>物品管理：通过语音存物品，语音查询物品，</p>
+</li>
+<li>
+<p>搬家情况下解放双手的存物品、查物品。</p>
+</li>
+<li>
+<p>语音笔记，闪念胶囊，一键快速录音并转写记录。</p>
+</li>
+<li>
+<p>app使用离线语音模型，所有功能均在本地处理，全程不用联网，不上传用户任何数据。</p>
+</li>
+</ul>
+<p>app页面-简单介绍：
+<img loading="lazy" 
+     src="/img/%e6%90%ac%e5%ae%b6app1.webp" 
+     alt="" 
+      width="800"  
+      />
+<img loading="lazy" 
+     src="/img/%e6%90%ac%e5%ae%b6app2.webp" 
+     alt="" 
+      width="300"  
+      /></p>
+<h2 id="适用场景">适用场景：<a hidden class="anchor" aria-hidden="true" href="#适用场景">#</a></h2>
+<ul>
+<li>平时总找不到东西放哪里的；</li>
+<li>想物品管理，但是懒得打字的，觉得打字效率太慢了；</li>
+<li>搬家收纳时，把物品放入了某个箱子，但是去新家时不知道放在哪个箱子里；</li>
+<li>搬家时在箱子上写了标签备注，但是只写箱子里的大致分类和主要事物，由于在搬家时箱子里一般会放入一些填充空间的杂物，比如放锅碗瓢盆的箱子里，担心互相碰坏，可能会放个有弹性的洗发露进去填充空间。但是最后封箱的时候忘记了标注洗发露，结果新家复原的时候找不到洗发露，我就遇到过好几次这种(苦恼</li>
+<li>想临时记个笔记，但是嫌app启动步骤太多的(解锁手机、找到app，点击新建按钮，开始打字)</li>
+</ul>
+<p>基于上述原因，开发了声物记app。</p>
+<h2 id="功能1-语音存物品">功能1: 语音存物品<a hidden class="anchor" aria-hidden="true" href="#功能1-语音存物品">#</a></h2>
+<p>理念：不用打字，直接长按录音说：洗发露在3号箱子里、牙刷在厨房小推车；就会拆分成：洗发露-3号箱子；牙刷-厨房小推车，一键存为物品记录。
+<img loading="lazy" 
+     src="/img/%e5%ad%98%e7%89%a9%e5%93%81.gif" 
+     alt="" 
+      width="280"  
+      /></p>
+<h2 id="功能2-语音存物品-热词替换">功能2: 语音存物品-热词替换<a hidden class="anchor" aria-hidden="true" href="#功能2-语音存物品-热词替换">#</a></h2>
+<p>我的普通话不太标准，因此增加了热词替换功能</p>
+<p>比如：冰箱，我的发音会被识别成冰响，和我有同样困扰的，可以去设置替换词：冰响 = 冰箱，就可以自动替换了(此处功能为借鉴)</p>
+<h2 id="功能3-语音查询物品-双重查询">功能3: 语音查询物品-双重查询<a hidden class="anchor" aria-hidden="true" href="#功能3-语音查询物品-双重查询">#</a></h2>
+<p>很着急找东西的时候，我是真的懒得打字，所以查询物品也支持语音查询。并且支持物品和位置双重查询。</p>
+<p>比如：电风扇在哪里-&gt;电风扇在桌子上。</p>
+<p>或者：客厅里有什么-&gt;客厅里有收音机。
+<img loading="lazy" 
+     src="/img/%e6%9f%a5%e7%89%a9%e5%93%81.gif" 
+     alt="" 
+      width="280"  
+      /></p>
+<h2 id="功能4-搬家模式-解放双手">功能4: 搬家模式-解放双手<a hidden class="anchor" aria-hidden="true" href="#功能4-搬家模式-解放双手">#</a></h2>
+<p>在搬家模式下：就不用长按录音输入了，直接把手机放在一旁，app会根据声音活跃度智能检测并开始录音识别。一边把物品放入箱子里，一边对着手机说话就行。搬家时也不用一直看着屏幕，app有语音反馈，识别失败会有提示音，成功时会有语音朗读：【已把牙刷放入绿色箱子】，解放双手，解放眼睛，专注搬家(误</p>
+<p>搬家模式的演示视频：（声音较大，注意调整音量）</p>
+<p><div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+    <iframe 
+        src="//player.bilibili.com/player.html?bvid=BV11yM96nE23&page=1"
+        scrolling="no"
+        border="0"
+        frameborder="no"
+        framespacing="0"
+        allowfullscreen="true"
+        style="position:absolute; width:100%; height:100%; left:0; top:0;">
+    </iframe>
+</div>
+<a href="https://www.bilibili.com/video/BV11yM96nE23/">https://www.bilibili.com/video/BV11yM96nE23/</a></p>
+<hr>
+<h2 id="功能5-随手记-闪念胶囊">功能5: 随手记-闪念胶囊<a hidden class="anchor" aria-hidden="true" href="#功能5-随手记-闪念胶囊">#</a></h2>
+<p>由于很喜欢闪念胶囊的功能设计，不用锤子后，市面上又没有类似的并且我觉得满意的app，就想着自己做一个类似的放进去。</p>
+<p>核心功能是支持长按音量键，就能快速启动app并且开始录音，然后再次长按就能转写文字。
+<img loading="lazy" 
+     src="/img/%e9%97%aa%e5%bf%b5-%e5%bf%ab%e9%80%9f%e5%bd%95%e9%9f%b3%e7%ac%94%e8%ae%b0.gif" 
+     alt="" 
+      width="280"  
+      /></p>
+<p>对于不方便说话的场景：双击音量键，就能快速启动app并新建文本笔记，键盘都自动拉起了，一步到位，减轻磨损。</p>
+<p><img loading="lazy" 
+     src="/img/%e9%97%aa%e5%bf%b5-%e5%bf%ab%e9%80%9f%e6%96%87%e6%9c%ac%e7%ac%94%e8%ae%b0.gif" 
+     alt="" 
+      width="280"  
+      /></p>
+<p>举例场景：走在路上突然想记录，从口袋里拿出手机，按下电源键点亮屏幕，直接长按音量键，app启动录音时会震动反馈，此时就可开始说话，说完再长按音量键，2次震动反馈后转写文字，全程不用看屏幕找按钮。</p>
+<p>如果使用手机系统自带的方式来绑定快捷方式，比如三星的日常程序、甚至不用亮屏，不用解锁，直接就能启动，就真的和闪念胶囊在启动效率上没有区别了。</p>
+<p><strong>特别的说明</strong>：随手记的快速录音和快速文本笔记，手机只要亮屏就能启动，<strong>未解锁情况下也能正常录音并转写</strong>(得意，叉腰)。</p>
+<p>(补充说明：快速录音功能需要<strong>开启无障碍</strong>权限，港版三星只需开启无障碍就行，小米手机需要额外开启：后台弹出页面、锁屏显示、后台-无限制、自启动等权限，不然无障碍会被关)</p>
+<p>（补充2：由于app未上架，所以无障碍开启时大概率会遇到提示：<strong>受限制；由受限设置控制</strong>）解决方法：不同手机路径有区别，三星是进入应用详情-点击右上角-开启-授权；小米是应用信息-权限管理-右上角-允许应用获取权限-授权，后续再去无障碍里开启就行）</p>
+<p>具体开启步骤可以参考下方图片里的内容(图片引用自gkd 的官方文档介绍)</p>
+<p><img loading="lazy" 
+     src="/img/%e5%8f%97%e9%99%90%e5%88%b6%e8%ae%be%e7%bd%ae.webp" 
+     alt="" 
+      width="380"  
+      />
+图片原链接: <a href="https://gkd.li/guide/faq">https://gkd.li/guide/faq</a></p>
+<p>本app开源，没有联网功能，完全离线可用，可以放心开启无障碍。不开也不影响其他功能，只会影响快速录音笔记。</p>
+<p>随手记还支持以下功能：</p>
+<h3 id="功能51快速跳转和ai对话">功能5.1：快速跳转和ai对话<a hidden class="anchor" aria-hidden="true" href="#功能51快速跳转和ai对话">#</a></h3>
+<p>点击笔记卡片的【对话按钮】，就能把文字复制，并打开对应的AI应用，快速开始对话(Chatgpt、DeepSeek、Kimi)
+<img loading="lazy" 
+     src="/img/%e8%b7%b3%e8%bd%acai%e5%af%b9%e8%af%9d.gif" 
+     alt="" 
+      width="280"  
+      /></p>
+<h3 id="防吐槽">防吐槽：<a hidden class="anchor" aria-hidden="true" href="#防吐槽">#</a></h3>
+<p>有人可能会觉得这个功能没啥用，因为gpt里本身就支持语音转文字，但是我就是不想把我的声音信息传出去。</p>
+<p>又有人会问了，现在的输入法都有离线语音功能，完全可以关闭这些输入法的联网权限，使用离线语音识别来使用，回应：那些输入法我信不过，因为输入法就算关掉联网权限，也可以通过跨应用数据共享信息来上传服务器。</p>
+<p>而我用的小企鹅输入法，虽然开源安全，但是语音识别实在是不好用。</p>
+<p>综上，开发了这个功能。</p>
+<h3 id="功能52-日历待办">功能5.2: 日历待办<a hidden class="anchor" aria-hidden="true" href="#功能52-日历待办">#</a></h3>
+<p>在笔记中检测到时间，对应时间就会变为可点击的蓝色，点击后就能创建提醒。相当于一个闹钟待办。比如：周三下午6点提醒我去看电影-【周三下午6点】就会变成蓝色，点击后就能创建对应时间【去看电影】的提醒。
+<img loading="lazy" 
+     src="/img/%e6%97%a5%e5%8e%86%e6%8f%90%e9%86%92.gif" 
+     alt="" 
+      width="280"  
+      /></p>
+<h3 id="功能53-随手记-也支持语音查询物品">功能5.3: 随手记-也支持语音查询物品<a hidden class="anchor" aria-hidden="true" href="#功能53-随手记-也支持语音查询物品">#</a></h3>
+<p>可在随手记页面，直接说：牙刷在哪里，也能触发物品查询。
+<img loading="lazy" 
+     src="/img/%e9%9a%8f%e6%89%8b%e8%ae%b0-%e8%af%ad%e9%9f%b3%e6%9f%a5%e7%89%a9%e5%93%81.gif" 
+     alt="" 
+      width="280"  
+      /></p>
+<h2 id="功能6-支持md-和obsidian搭配">功能6: 支持md-和obsidian搭配<a hidden class="anchor" aria-hidden="true" href="#功能6-支持md-和obsidian搭配">#</a></h2>
+<p>笔记支持导出为md格式，可以设定导出文件夹绑定为obsidian的文件夹，就能在手机上快速录入笔记到obsidian中了，这样就解决obsidian的移动端没有语音识别的痛点了，众所周知，obsidian的安卓版实在是启动太慢了，移动端编辑体验也实在是不好。
+<img loading="lazy" 
+     src="/img/ob%e5%90%8c%e6%ad%a5%e5%af%bc%e5%85%a5.webp" 
+     alt="" 
+      width="480"  
+      /></p>
+<h2 id="数据-用户掌握">数据-用户掌握<a hidden class="anchor" aria-hidden="true" href="#数据-用户掌握">#</a></h2>
+<p>关于数据方面，笔记和物品列表都支持导入导出，格式是csv表格。</p>
+<h2 id="项目仓库地址">项目仓库地址：<a hidden class="anchor" aria-hidden="true" href="#项目仓库地址">#</a></h2>
+<p><a href="https://github.com/fantasyao/shengwuji">https://github.com/fantasyao/shengwuji</a></p>
+<h2 id="app下载地址">app下载地址：<a hidden class="anchor" aria-hidden="true" href="#app下载地址">#</a></h2>
+<p><a href="https://github.com/fantasyao/shengwuji/releases">https://github.com/fantasyao/shengwuji/releases</a><br>
+下载apk，安装即可。</p>
+<h2 id="后续开发计划">后续开发计划<a hidden class="anchor" aria-hidden="true" href="#后续开发计划">#</a></h2>
+<ul>
+<li>
+<p>美化页面-科技以换皮为本</p>
+</li>
+<li>
+<p>优化搬家模式下的声音检测和识别效果</p>
+</li>
+<li>
+<p>优化搬家模式的语音反馈，现阶段语音还是有点机械</p>
+</li>
+<li>
+<p>增加主题编辑器，让用户自己设计改造喜欢的页面</p>
+</li>
+</ul>
+<p>致谢：</p>
+<p>本app使用flutter开发，用的语音框架是sherpa_onnx，语音模型是SenseVoice模型。</p>
+<p>灵感来源：</p>
+<p>热词替换功能，来自于<strong>CapsWriter</strong></p>
+<p>音量键长按录音的功能，来自于<strong>idea note</strong></p>
+<p>侧滑删除动效，来自于<strong>小宇宙的订阅列表</strong></p>
+<p>闪念胶囊来自于锤子</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+      <li><a href="https://fantasyao.github.io/tags/app%E5%BC%80%E5%8F%91/">app开发</a></li>
+    </ul>
+<nav class="paginav">
+  <a class="next" href="https://fantasyao.github.io/posts/%E8%AE%A9%E5%B0%8F%E4%BC%81%E9%B9%85%E8%BE%93%E5%85%A5%E6%B3%95%E6%94%AF%E6%8C%8114%E9%94%AE%E4%BD%8D%E5%8F%8C%E6%8B%BC/">
+    <span class="title">下一页 »</span>
+    <br>
+    <span>让小企鹅输入法支持14键、18键键位双拼</span>
+  </a>
+</nav>
+
+
+<ul class="share-buttons">
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 开源、纯本地的语音物品管理&#43;闪念胶囊App on x"
+            href="https://x.com/intent/tweet/?text=%e5%bc%80%e6%ba%90%e3%80%81%e7%ba%af%e6%9c%ac%e5%9c%b0%e7%9a%84%e8%af%ad%e9%9f%b3%e7%89%a9%e5%93%81%e7%ae%a1%e7%90%86%2b%e9%97%aa%e5%bf%b5%e8%83%b6%e5%9b%8aApp&amp;url=https%3a%2f%2ffantasyao.github.io%2fposts%2f%25E5%25BC%2580%25E6%25BA%2590%25E7%25BA%25AF%25E6%259C%25AC%25E5%259C%25B0%25E7%259A%2584%25E8%25AF%25AD%25E9%259F%25B3%25E7%2589%25A9%25E5%2593%2581%25E7%25AE%25A1%25E7%2590%2586%2b%25E9%2597%25AA%25E5%25BF%25B5%25E8%2583%25B6%25E5%259B%258Aapp%2f&amp;hashtags=app%e5%bc%80%e5%8f%91">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M512 62.554 L 512 449.446 C 512 483.97 483.97 512 449.446 512 L 62.554 512 C 28.03 512 0 483.97 0 449.446 L 0 62.554 C 0 28.03 28.029 0 62.554 0 L 449.446 0 C 483.971 0 512 28.03 512 62.554 Z M 269.951 190.75 L 182.567 75.216 L 56 75.216 L 207.216 272.95 L 63.9 436.783 L 125.266 436.783 L 235.9 310.383 L 332.567 436.783 L 456 436.783 L 298.367 228.367 L 432.367 75.216 L 371.033 75.216 Z M 127.633 110 L 164.101 110 L 383.481 400.065 L 349.5 400.065 Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 开源、纯本地的语音物品管理&#43;闪念胶囊App on telegram"
+            href="https://telegram.me/share/url?text=%e5%bc%80%e6%ba%90%e3%80%81%e7%ba%af%e6%9c%ac%e5%9c%b0%e7%9a%84%e8%af%ad%e9%9f%b3%e7%89%a9%e5%93%81%e7%ae%a1%e7%90%86%2b%e9%97%aa%e5%bf%b5%e8%83%b6%e5%9b%8aApp&amp;url=https%3a%2f%2ffantasyao.github.io%2fposts%2f%25E5%25BC%2580%25E6%25BA%2590%25E7%25BA%25AF%25E6%259C%25AC%25E5%259C%25B0%25E7%259A%2584%25E8%25AF%25AD%25E9%259F%25B3%25E7%2589%25A9%25E5%2593%2581%25E7%25AE%25A1%25E7%2590%2586%2b%25E9%2597%25AA%25E5%25BF%25B5%25E8%2583%25B6%25E5%259B%258Aapp%2f">
+            <svg version="1.1" xml:space="preserve" viewBox="2 2 28 28" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M26.49,29.86H5.5a3.37,3.37,0,0,1-2.47-1,3.35,3.35,0,0,1-1-2.47V5.48A3.36,3.36,0,0,1,3,3,3.37,3.37,0,0,1,5.5,2h21A3.38,3.38,0,0,1,29,3a3.36,3.36,0,0,1,1,2.46V26.37a3.35,3.35,0,0,1-1,2.47A3.38,3.38,0,0,1,26.49,29.86Zm-5.38-6.71a.79.79,0,0,0,.85-.66L24.73,9.24a.55.55,0,0,0-.18-.46.62.62,0,0,0-.41-.17q-.08,0-16.53,6.11a.59.59,0,0,0-.41.59.57.57,0,0,0,.43.52l4,1.24,1.61,4.83a.62.62,0,0,0,.63.43.56.56,0,0,0,.4-.17L16.54,20l4.09,3A.9.9,0,0,0,21.11,23.15ZM13.8,20.71l-1.21-4q8.72-5.55,8.78-5.55c.15,0,.23,0,.23.16a.18.18,0,0,1,0,.06s-2.51,2.3-7.52,6.8Z" />
+            </svg>
+        </a>
+    </li>
+</ul>
+
+  </footer>
+<div>
+    <div class="pagination__title">
+        <span class="pagination__title-h" style="font-size: 20px;">💬评论</span>
+        <hr />
+    </div>
+    <div id="tcomment"></div>
+    <script src="https://s4.zstatic.net/ajax/libs/twikoo/1.6.31/twikoo.all.min.js" integrity="sha384-aPEgCi5Gx/7sxJGAb9lg1AuaOY9IjcQ9NbJuJ8VVvNipgzU+iWMb6gPZAKCZayUd" crossorigin="anonymous"></script>
+    <script>
+        twikoo.init({
+            envId: "https://fantasyao.netlify.app/.netlify/functions/twikoo",  
+            el: "#tcomment",
+            lang: 'zh-CN',
+            region: 'ap-guangzhou',  
+            
+        });
+    </script>
+</div>
+
+</article>
+    </main>
+    
+<footer class="footer">
+    <span>&copy; 2026 <a href="https://fantasyao.github.io/">青云的Blog</a></span>
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            document.body.classList.add('dark');
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = '复制';
+
+        function copyingDone() {
+            copybutton.innerHTML = '已复制！';
+            setTimeout(() => {
+                copybutton.innerHTML = '复制';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+
+</html>

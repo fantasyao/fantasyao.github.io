@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>app开发 on 青云的Blog</title>
+    <link>https://fantasyao.github.io/tags/app%E5%BC%80%E5%8F%91/</link>
+    <description>Recent content in app开发 on 青云的Blog</description>
+    <image>
+      <title>青云的Blog</title>
+      <url>https://fantasyao.github.io/images/papermod-cover.png</url>
+      <link>https://fantasyao.github.io/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh</language>
+    <lastBuildDate>Wed, 29 Jul 2026 01:33:29 +0800</lastBuildDate>
+    <atom:link href="https://fantasyao.github.io/tags/app%E5%BC%80%E5%8F%91/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>开源、纯本地的语音物品管理&#43;闪念胶囊App</title>
+      <link>https://fantasyao.github.io/posts/%E5%BC%80%E6%BA%90%E7%BA%AF%E6%9C%AC%E5%9C%B0%E7%9A%84%E8%AF%AD%E9%9F%B3%E7%89%A9%E5%93%81%E7%AE%A1%E7%90%86&#43;%E9%97%AA%E5%BF%B5%E8%83%B6%E5%9B%8Aapp/</link>
+      <pubDate>Wed, 29 Jul 2026 01:33:29 +0800</pubDate>
+      <guid>https://fantasyao.github.io/posts/%E5%BC%80%E6%BA%90%E7%BA%AF%E6%9C%AC%E5%9C%B0%E7%9A%84%E8%AF%AD%E9%9F%B3%E7%89%A9%E5%93%81%E7%AE%A1%E7%90%86&#43;%E9%97%AA%E5%BF%B5%E8%83%B6%E5%9B%8Aapp/</guid>
+      <description>离线版的闪念胶囊+物品管理</description>
+    </item>
+  </channel>
+</rss>
